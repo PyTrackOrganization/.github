@@ -1,132 +1,111 @@
 <div align="center">
 
-<img src="https://www.pytrack.com.br/new-logo.png" alt="PyTrack" width="120" />
+<img src="https://www.pytrack.com.br/new-logo.png" alt="PyTrack" width="104" />
 
 # PyTrack
 
-### A plataforma definitiva para dominar Python — do primeiro `print()` à carreira profissional.
+**Do primeiro print() à carreira em Python.** Uma plataforma de ensino com trilhas guiadas, milhares de exercícios corrigidos por IA, uma IDE Python que roda no navegador, projetos para portfólio, comunidade e preparação para entrevista.
 
-**Aprenda. Pratique. Seja contratado.**
+[![Plataforma](https://img.shields.io/badge/Plataforma-pytrack.com.br-3776AB?style=for-the-badge)](https://www.pytrack.com.br)
+[![Teste grátis](https://img.shields.io/badge/Teste_gr%C3%A1tis-7_dias_sem_cart%C3%A3o-29E0A9?style=for-the-badge&labelColor=1f2937)](https://www.pytrack.com.br/precos)
+[![Planos](https://img.shields.io/badge/Planos-a_partir_de_R%24_10%2Fm%C3%AAs-9956F6?style=for-the-badge)](https://www.pytrack.com.br/precos)
+[![IDE](https://img.shields.io/badge/IDE-Python_no_navegador-FFD43B?style=for-the-badge&labelColor=3776AB)](#como-funciona)
 
-[🌐 Acessar a plataforma](https://www.pytrack.com.br) · [💳 Planos e preços](https://www.pytrack.com.br/precos) · [📊 Status](https://www.pytrack.com.br/status)
-
-<br/>
-
-![Python](https://img.shields.io/badge/Foco-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![EdTech](https://img.shields.io/badge/Setor-EdTech-9956F6?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-No%20ar-29E0A9?style=for-the-badge)
+[O que a PyTrack faz](#o-que-a-pytrack-faz) · [Em números](#em-números) · [Como funciona](#como-funciona) · [Trilhas](#trilhas) · [Planos](#planos) · [Arquitetura](#arquitetura) · [Segurança](#segurança-e-privacidade) · [Repositórios](#repositórios)
 
 </div>
 
 ---
 
-## 👋 Bem-vindo à organização PyTrack
+### O que a PyTrack faz
 
-Somos uma **EdTech** focada em um objetivo claro: **transformar iniciantes em desenvolvedores Python empregáveis**. Em vez de cursos soltos e tutoriais desconexos, oferecemos um **caminho guiado, prático e com acompanhamento** — tudo em um só lugar.
+Em vez de cursos soltos e tutoriais desconexos, um caminho guiado e prático, com acompanhamento, num lugar só.
 
-> Esta página é a porta de entrada da nossa organização. Aqui você entende **quem somos**, **o que oferecemos** e **como tudo funciona**.
+| Aprender | Praticar | Chegar ao mercado |
+|---|---|---|
+| Trilhas por objetivo, do absoluto zero ao avançado | Exercícios com correção por IA e explicação do erro | Roadmaps de carreira completos, já no plano grátis |
+| Módulos e lições com conteúdo guiado e exemplos que rodam | IDE Python no navegador (Pyodide): nada para instalar | Consultor de carreira com IA, vagas e banco de perguntas de entrevista |
+| Biblioteca de livros e assistente de IA para tirar dúvidas | Projetos para portfólio, do script ao SaaS | Comunidade com posts, ranking e conexões entre alunos |
+| Gamificação com XP, níveis e progresso visual | Trilha Suprema Python Mastery com projeto final SaaS | Atendimento personalizado a partir do plano Completo |
 
----
+### Em números
 
-## 🎯 Missão
+| | |
+|---|---|
+| **120+** módulos de conteúdo | **5.000** exercícios com correção por IA |
+| **Dezenas** de trilhas guiadas por objetivo | **0** instalação: Python roda no navegador por WebAssembly |
+| **7 dias** grátis, sem cartão | **R$ 10/mês** para começar no plano Essencial |
 
-Tornar o aprendizado de Python **direto, acessível e orientado a resultado** — com trilhas claras, prática real e mentoria por IA, levando cada aluno do zero ao mercado de trabalho.
+### Como funciona
 
----
+1. **Crie a conta** em [pytrack.com.br](https://www.pytrack.com.br) e escolha o seu objetivo no onboarding.
+2. **Siga a trilha recomendada**: conteúdo guiado, exemplo rodando na IDE do navegador e exercício logo em seguida.
+3. **Erre com quem explica**: a IA corrige o exercício e mostra por que o código falhou.
+4. **Monte o portfólio** com projetos reais e acompanhe XP, nível e progresso.
+5. **Prepare a entrevista** com o roadmap de carreira, o consultor com IA e o banco de perguntas.
 
-## 🧩 O que oferecemos
+### Trilhas
 
-| Produto | Descrição |
-|--------|-----------|
-| 🌐 **Plataforma Web** | Dashboard completo: trilhas, conteúdos, exercícios com IA, **IDE Python no navegador**, projetos, comunidade e carreira. |
-| 📱 **App Mobile** | Aplicativo Android para estudar em qualquer lugar (em desenvolvimento). |
-| 🖥️ **App Desktop** | Aplicativo para Windows, macOS e Linux (em desenvolvimento). |
-| 🤝 **Comunidade** | Rede social interna com posts, ranking, conexões e ajuda entre alunos. |
-| 💼 **Carreira** | Roadmap, consultor de carreira com IA, vagas e banco de perguntas de entrevista. |
+Backend · Dados · Engenharia de Dados · Machine Learning e IA · MLOps · Agentes de IA · DevOps e Cloud · Arquitetura ·
+Web Full-Stack · IoT · Automação · Segurança · Blockchain · Quant e Finanças, e mais.
 
----
-
-## 🛤️ Como funciona o aprendizado
-
-1. **Escolha sua trilha** — são **16 trilhas** por objetivo: Backend, Dados, Engenharia de Dados, Machine Learning & IA, DevOps & Cloud, Arquitetura, IoT, Automação, Segurança, Blockchain, Quant/Finanças e mais.
-2. **Estude com conteúdo guiado** — 80+ módulos e centenas de lições, do básico ao avançado.
-3. **Pratique de verdade** — 2.400+ exercícios com **correção por IA** e 1.300+ projetos para portfólio.
-4. **Evolua com gamificação** — XP, níveis e acompanhamento visual do seu progresso.
-5. **Prepare-se para o mercado** — projetos reais, mentoria por IA e preparação para entrevistas.
-
----
-
-## 💳 Planos
+### Planos
 
 | Plano | Preço | Para quem |
-|-------|-------|-----------|
-| **Grátis** | 7 dias | Experimentar a plataforma |
-| **Essencial** | R$ 10/mês | Aprender Python a fundo (todas as trilhas) |
-| **Completo** | R$ 19/mês | Plataforma inteira: comunidade, projetos, carreira e app |
-| **Suprema** | R$ 46/mês | Tudo + Trilha Suprema Python Mastery + projeto final SaaS |
-| **Vitalício** | R$ 697 (único) | Acesso total e permanente, para sempre |
+|---|---|---|
+| **Grátis** | 7 dias | experimentar tudo, com os roadmaps de carreira completos |
+| **Essencial** | R$ 10/mês | aprender Python a fundo, com todas as trilhas |
+| **Completo** | R$ 19/mês | a plataforma inteira: comunidade, projetos, carreira e atendimento personalizado |
+| **Suprema** | [ver preço](https://www.pytrack.com.br/precos) | tudo do Completo e a Trilha Suprema Python Mastery |
+| **Vitalício** | R$ 697 (pagamento único) | acesso total e permanente |
 
-✅ **7 dias grátis** · 🔁 upgrade/downgrade quando quiser · 🛡️ **garantia de reembolso de 7 dias**.
+Upgrade e downgrade quando quiser, cancelamento a qualquer momento e garantia de reembolso de 7 dias.
 
----
+### Arquitetura
 
-## 🛠️ Tecnologia
+```mermaid
+flowchart LR
+  A["Aluno"] --> W["Next.js na Vercel<br/>site, painel e API"]
+  W --> PY["IDE no navegador<br/>Pyodide / WebAssembly"]
+  W --> S[("Supabase<br/>Postgres com RLS e login")]
+  W --> IA["IA<br/>correção e mentoria"]
+  W --> ST["Stripe<br/>assinaturas"]
+  ST -- "webhook" --> W
+```
 
-Construímos com tecnologia moderna e escalável:
+### Stack
 
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat&logo=nextdotjs)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000?style=flat&logo=vercel)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Pyodide](https://img.shields.io/badge/Pyodide-3776AB?style=flat-square&logo=webassembly&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-Python roda **direto no navegador** via WebAssembly (Pyodide). Pagamentos seguros pela Stripe. Dados protegidos no Supabase.
+### Segurança e privacidade
 
----
+- Verificação em duas etapas e login com GitHub.
+- Segurança por linha (RLS) no banco: cada aluno só enxerga os próprios dados.
+- LGPD: exportação e exclusão dos dados a qualquer momento.
+- Pagamentos processados pela Stripe; a PyTrack não guarda cartão.
+- Proteção contra spam, abuso e acessos indevidos.
 
-## 🔒 Segurança e privacidade
+[Termos de uso](https://www.pytrack.com.br/termos) · [Política de privacidade](https://www.pytrack.com.br/privacidade) · [Status](https://www.pytrack.com.br/status)
 
-Levamos seus dados a sério:
+### Repositórios
 
-- 🔐 **Verificação em duas etapas (2FA)** e login com GitHub.
-- 🛡️ **Segurança por linha (RLS)** — cada usuário acessa apenas os próprios dados.
-- 🧾 **Conformidade com a LGPD** — você pode exportar ou excluir seus dados a qualquer momento.
-- 💳 Pagamentos processados pela **Stripe** (não armazenamos cartões).
-- 🚫 Proteções contra spam, abuso e acessos indevidos.
+| Repositório | O que tem | Acesso |
+|---|---|---|
+| [.github](https://github.com/PyTrackOrganization/.github) | esta página de apresentação da organização | público |
+| [pytrack](https://github.com/micro-saas-de-sucesso/pytrack) | a plataforma: site, painel, IDE no navegador, trilhas, exercícios, biblioteca e assistente de IA | privado, no portfólio [Micro SaaS de Sucesso](https://github.com/micro-saas-de-sucesso) |
 
-📄 [Termos de Uso](https://www.pytrack.com.br/termos) · [Política de Privacidade](https://www.pytrack.com.br/privacidade)
+Os apps para Android e desktop (Windows, macOS e Linux) estão em desenvolvimento e terão repositório próprio aqui.
 
----
+### Contato
 
-## 🚀 Como começar
+[pytrack.com.br](https://www.pytrack.com.br) · [Preços](https://www.pytrack.com.br/precos) · [LinkedIn](https://www.linkedin.com/company/pytrack/about/) · [estevamsouza.com.br](https://estevamsouza.com.br) · [GitHub @estevam5s](https://github.com/estevam5s) · [contato@estevamsouza.com.br](mailto:contato@estevamsouza.com.br)
 
-1. Crie sua conta em **[www.pytrack.com.br](https://www.pytrack.com.br)**.
-2. Escolha seu **objetivo** no onboarding.
-3. Comece pela trilha recomendada — **7 dias grátis**, sem cartão.
-4. Evolua e, quando quiser, assine para liberar tudo.
-
----
-
-## 💬 Suporte e contato
-
-- 🆘 Suporte direto dentro da plataforma (**Configurações → Suporte**).
-- 📊 Disponibilidade dos serviços em **[/status](https://www.pytrack.com.br/status)**.
-- ✉️ Contato: `contato@estevamsouza.com.br`
-
----
-
-## 📌 Sobre esta organização
-
-Esta organização reúne os repositórios do ecossistema PyTrack (plataforma web, apps mobile e desktop, e ferramentas internas). Os repositórios podem ser **privados**; esta página pública existe para apresentar o projeto a alunos, parceiros e interessados.
-
-<div align="center">
-<br/>
-
-**Feito com 🐍 e ☕ para a comunidade Python.**
-
-⭐ Acompanhe a organização para novidades.
-
-<a href="https://www.pytrack.com.br">www.pytrack.com.br</a>
-
-</div>
+<sub>© Estevam Souza · PyTrack</sub>
